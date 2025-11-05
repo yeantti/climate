@@ -1,0 +1,235 @@
+# climate
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoWave - Youth-led Ecological Movement</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Noto+Sans+KR:wght@400;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Noto Sans KR', 'Montserrat', sans-serif;
+      color: #333;
+      background-color: #f7f9f8;
+      line-height: 1.6;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.9);
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+    }
+
+    header h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      color: #3ba76c;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #3ba76c;
+    }
+
+    section {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 100px 20px 60px;
+      text-align: center;
+      transition: background 0.6s ease;
+    }
+
+    .home {
+      background: linear-gradient(to bottom right, #dff5e5, #f0fff8);
+    }
+
+    .home h2 {
+      font-size: 3em;
+      color: #2e7d58;
+      margin-bottom: 20px;
+    }
+
+    .home p {
+      max-width: 700px;
+      font-size: 1.2em;
+      color: #444;
+    }
+
+    .intro {
+      background: #ffffff;
+    }
+
+    .activities {
+      background: #f1f9f2;
+    }
+
+    .campaign {
+      background: #e6f5ec;
+    }
+
+    .news {
+      background: #ffffff;
+    }
+
+    .contact {
+      background: #f1f9f2;
+    }
+
+    section h2 {
+      font-size: 2.5em;
+      color: #2e7d58;
+      margin-bottom: 20px;
+    }
+
+    section p {
+      max-width: 750px;
+      font-size: 1.1em;
+      color: #444;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 24px;
+      background: #3ba76c;
+      color: #fff;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: #2e7d58;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #3ba76c;
+      color: #fff;
+      font-size: 0.9em;
+    }
+
+    /* Scroll reveal animation */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 1s ease-out, transform 1s ease-out;
+    }
+
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>EcoWave</h1>
+    <nav>
+      <a href="#intro">소개</a>
+      <a href="#activities">핵심활동</a>
+      <a href="#campaign">캠페인 참여</a>
+      <a href="#news">뉴스·스토리</a>
+      <a href="#contact">후원·문의</a>
+    </nav>
+  </header>
+
+  <section class="home fade-in" id="home">
+    <h2>EcoWave</h2>
+    <p>청소년이 주도하는 생태 변화의 물결 🌊  
+      작은 실천이 지구를 바꾸는 거대한 파도가 됩니다.</p>
+    <a href="#intro" class="btn">더 알아보기</a>
+  </section>
+
+  <section class="intro fade-in" id="intro">
+    <h2>우리의 이야기</h2>
+    <p>EcoWave는 청소년이 중심이 되어 환경 문제를 직접 탐구하고,  
+      지역사회와 함께 지속 가능한 변화를 만들어가는 비영리 재단입니다.  
+      지구를 위한 모든 실천의 시작점을 함께 만들어갑니다.</p>
+  </section>
+
+  <section class="activities fade-in" id="activities">
+    <h2>핵심 활동</h2>
+    <p>🌿 플라스틱 제로 캠페인<br>
+       🪴 도시 생태 탐사 프로젝트<br>
+       🔄 업사이클링 창작 워크숍<br>
+       💌 정기 뉴스레터 발행</p>
+  </section>
+
+  <section class="campaign fade-in" id="campaign">
+    <h2>캠페인 참여하기</h2>
+    <p>지구를 위한 당신의 첫 걸음!  
+      지금 EcoWave의 환경 캠페인에 참여해보세요.  
+      온라인 참여, 지역 봉사, 콘텐츠 제작 등 다양한 방법이 있습니다.</p>
+    <a href="#contact" class="btn">참여 문의</a>
+  </section>
+
+  <section class="news fade-in" id="news">
+    <h2>뉴스 & 스토리</h2>
+    <p>🌍 10월호 뉴스레터: 청소년이 만든 ‘플라스틱 제로 주간’<br>
+       🍃 블로그 스토리: 학교에서의 첫 업사이클링 도전기<br>
+       💬 인터뷰: “환경운동은 거창하지 않아도 돼요.”</p>
+  </section>
+
+  <section class="contact fade-in" id="contact">
+    <h2>후원 및 문의</h2>
+    <p>EcoWave는 여러분의 참여와 후원으로 성장합니다.  
+      함께 지속 가능한 미래를 만들어가요.<br><br>
+      📧 contact@ecowave.org<br>
+      💚 후원 계좌: EcoWave Foundation</p>
+  </section>
+
+  <footer>
+    © 2025 EcoWave Foundation | Youth for Earth
+  </footer>
+
+  <script>
+    // 스크롤 시 fade-in 효과
+    const fadeEls = document.querySelectorAll('.fade-in');
+
+    function revealOnScroll() {
+      const triggerBottom = window.innerHeight * 0.9;
+      fadeEls.forEach(el => {
+        const boxTop = el.getBoundingClientRect().top;
+        if (boxTop < triggerBottom) {
+          el.classList.add('visible');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', revealOnScroll);
+    revealOnScroll(); // 초기 호출
+  </script>
+
+</body>
+</html>
